@@ -1,4 +1,5 @@
 package co.edu.uniajc.sate.evaluador;
+import co.edu.uniajc.sate.service.EvaluadorInasistencia;
 
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;

@@ -1,6 +1,6 @@
 package co.edu.uniajc.sate.repository;
 
-import co.edu.uniajc.sate.model.Estudiante;
+import co.edu.uniajc.sate.repository.EstudianteRepository;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;

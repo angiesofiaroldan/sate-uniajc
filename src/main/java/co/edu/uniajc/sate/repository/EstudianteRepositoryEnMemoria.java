@@ -1,11 +1,12 @@
 package co.edu.uniajc.sate.repository;
 
-import co.edu.uniajc.sate.repository.EstudianteRepository;
+import co.edu.uniajc.sate.model.Estudiante;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
+
 
 public class EstudianteRepositoryEnMemoria implements EstudianteRepository {
 
